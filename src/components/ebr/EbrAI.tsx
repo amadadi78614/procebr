@@ -11,7 +11,7 @@ export default function EbrAI() {
     <div className="slide-enter space-y-3">
       <MbrHero
         eyebrow="AI transformation · WNS Transformation team"
-        title="From RPA at scale to an enterprise AI proof of concept"
+        title="From RPA at scale to enterprise AI capability"
         sub="WNS (part of Capgemini) Transformation, with WNS Analytics, has moved Telkom Procurement from bots in production to AI tested in a real workflow."
         right={
           <div className="flex flex-wrap gap-2">
@@ -67,20 +67,20 @@ export default function EbrAI() {
         })}
       </div>
 
-      <Panel title={`Enterprise AI proof of concept: ${POC.name}`} tag="Transformation-led · with Analytics and the Telkom team" accent="#7C3AED">
+      <Panel title="The capability has been demonstrated. The next challenge is enterprise enablement." tag="Capgemini Transformation and Analytics" accent="#7C3AED">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
           <div className="space-y-2">
-            <div className="rounded-xl bg-[#FEF2F2] border border-[#FECACA] p-3">
-              <div className="text-[10px] font-black uppercase tracking-wider text-[#B91C1C] mb-1">Problem</div>
+            <div className="rounded-xl bg-[#F0FDF4] border border-[#BBF7D0] p-3">
+              <div className="text-[10px] font-black uppercase tracking-wider text-[#15803D] mb-1">What we have demonstrated</div>
               <p className="text-[11px] text-[#334155] leading-snug">{POC.problem}</p>
             </div>
             <div className="rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] p-3">
-              <div className="text-[10px] font-black uppercase tracking-wider text-[#1670C0] mb-1">Objective</div>
+              <div className="text-[10px] font-black uppercase tracking-wider text-[#1670C0] mb-1">What we have learned</div>
               <p className="text-[11px] text-[#334155] leading-snug">{POC.objective}</p>
             </div>
           </div>
           <div>
-            <div className="text-[10px] font-black uppercase tracking-wider text-[#64748B] mb-1.5">How the capability is built</div>
+            <div className="text-[10px] font-black uppercase tracking-wider text-[#64748B] mb-1.5">From business problem to embedded intelligence</div>
             <ol className="space-y-1.5">
               {POC.steps.map((s, i) => (
                 <li key={s.t} className="flex gap-2 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-2">
@@ -94,7 +94,7 @@ export default function EbrAI() {
             </ol>
           </div>
           <div>
-            <div className="text-[10px] font-black uppercase tracking-wider text-[#64748B] mb-1.5">Value demonstrated</div>
+            <div className="text-[10px] font-black uppercase tracking-wider text-[#64748B] mb-1.5">The value potential demonstrated</div>
             <div className="grid grid-cols-1 gap-1.5">
               {POC.value.map(v => (
                 <div key={v} className="flex items-start gap-2 rounded-lg bg-[#F0FDF4] border border-[#BBF7D0] px-2.5 py-1.5">
@@ -106,7 +106,7 @@ export default function EbrAI() {
           </div>
         </div>
         <div className="mt-3 rounded-xl border border-[#BFDBFE] bg-[#EFF6FF] p-3">
-          <div className="text-[10px] font-black uppercase tracking-wider text-[#1670C0] mb-2">Microsoft route: next step</div>
+          <div className="text-[10px] font-black uppercase tracking-wider text-[#1670C0] mb-2">The hurdle we are clearing</div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
             {MICROSOFT_ROUTE.map((m, i) => (
               <div key={m.t} className="flex items-start gap-2">

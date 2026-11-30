@@ -104,23 +104,21 @@ export const ENTERPRISE_GAP = [
 ]
 
 export const POC = {
-  name: 'SAP contract operationalisation readiness',
-  problem: 'Contract, approval and supporting documents are fragmented and manually interpreted at the Sourcing-to-Operations handover. Missing or conflicting information often surfaces only when agreements are captured in SAP, causing contract and spend misalignment.',
-  objective: 'A secure AI readiness assessor that reviews contract packs, extracts the operational data SAP needs, reconciles supporting documents and produces an evidence-cited SAP readiness report, a prioritised missing-information register and clear human-review points.',
+  name: 'enterprise enablement',
+  problem: 'Practical AI development has shown the potential to apply enterprise information and business logic to specific, repeatable business tasks, moving beyond conventional personal AI productivity.',
+  objective: 'AI capability is advancing rapidly, but meaningful enterprise adoption is paced by stakeholder involvement, information dependencies, governance and workflow integration.',
   steps: [
-    { t: 'Collect the evidence', b: 'Contract and schedules, governance pack, CW information, SAP ECC 46 agreement data, SME input' },
-    { t: 'Codify the knowledge', b: 'Contract types, required SAP fields, value and date controls, split logic, evidence standards' },
-    { t: 'Apply AI-assisted assessment', b: 'Classify documents, extract source-cited facts, reconcile values, dates and parties, flag gaps' },
-    { t: 'Validate with accountable humans', b: 'Sourcing, Procurement Ops, Governance, SAP/master data, Legal and Finance accept or correct findings' },
-    { t: 'Produce and reuse', b: 'Readiness report, missing-information register, SAP-ready handover actions; corrections improve the next run' },
+    { t: 'Enterprise information', b: 'Data and knowledge' },
+    { t: 'Business processes', b: 'Existing workflows' },
+    { t: 'Business rules', b: 'Context and controls' },
+    { t: 'Enterprise AI capability', b: 'Purpose-built, governed and integrated: a conceptual implementation model' },
+    { t: 'Embedded intelligence', b: 'Intelligent outputs, workflow enablement and decision support with human oversight' },
   ],
   value: [
-    'Earlier identification of operationalisation blockers',
-    'Less cash leakage, stronger spend control',
-    'Faster, more consistent contract review',
-    'Auditability through source-linked findings',
-    'Reusable across suppliers and agreement types',
-    'Confidential analysis through a locally hosted AI route',
+    'Reduced manual effort',
+    'Consistent execution',
+    'Workflow intelligence',
+    'Scalable team productivity',
   ],
 }
 
@@ -164,7 +162,7 @@ export const RPA_DELIVERED = ['R1 services in PRs', 'Apple acknowledgement', 'Au
 export const RPA_IN_FLIGHT = ['Deletion letter review', 'Virtual Pay solution (ABSA VCN)']
 
 export const MICROSOFT_ROUTE = [
-  { t: 'Built', b: 'WNS solution built and tested on masked, then real, Telkom contracts' },
-  { t: 'Microsoft POC environment', b: 'Microsoft provides the POC environment within Telkom’s enterprise AI ecosystem' },
-  { t: 'Lift and shift', b: 'The WNS-built solution moves into the Microsoft environment and is validated with Telkom' },
+  { t: 'Enterprise AI licensing', b: 'Motivations in progress for appropriate enterprise AI licences' },
+  { t: 'Approved environments', b: 'Working with Microsoft on an approved environment to prove capability safely' },
+  { t: 'Fit-for-purpose infrastructure', b: 'To move demonstrated capabilities towards operational deployment' },
 ]

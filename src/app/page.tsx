@@ -18,7 +18,7 @@ const SLIDES = [
     hl: 'Six months in review · Data maturity curve',
     icon: Gauge, component: EbrAnalytics },
   { id: 3, label: 'AI Transformation', group: 'FY27 H1 EBR', tag: 'AI TRANSFORMATION',
-    hl: 'RPA in production · Enterprise AI proof of concept · Microsoft route · Use cases · What we need',
+    hl: 'RPA in production · What we learned · Enterprise enablement · Use cases · What we need',
     icon: Zap, component: EbrAI },
   { id: 4, label: 'Way Forward', group: 'FY27 H1 EBR', tag: 'WAY FORWARD',
     hl: 'Operational excellence initiatives · Operational shift',
