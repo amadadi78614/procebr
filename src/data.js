@@ -22,25 +22,17 @@ const CONFIG = {
       id: 'operations', label: 'Operations', title: 'FY26 vs FY27 H1: faster, more automated purchasing',
       blocks: [
         {
-          type: 'hero', items: [
-            { value: '91%', label: 'PR Create bot (in scope)', sub: 'FY26: 59% · +32 pp', tone: 'good' },
-            { value: '89%', label: 'PO Create bot', sub: 'FY26: 84% · +5 pp', tone: 'good' },
-            { value: '↓25%', label: 'Spot buy TAT (PR to PO)', sub: '89.9 → 67.4 business hours', tone: 'good' },
-            { value: '↓46%', label: 'PO acknowledgement TAT', sub: '31.3 → 16.8 hours · 4 days to 2', tone: 'good' },
+          type: 'improve', span: 8, rows: 6, cols: 2, title: 'Every measure improved since the last EBR',
+          footnote: 'PR Create is measured on the PRs in the bot\'s scope (mainly CMAC).',
+          items: [
+            { label: 'PR Create bot (in scope)', from: 59, to: 91, fromText: '59%', toText: '91%', badge: '+32 pts', plain: 'The bot now handles 9 in 10 requests, up from about 6 in 10.' },
+            { label: 'PO Create bot', from: 84, to: 89, fromText: '84%', toText: '89%', badge: '+5 pts', plain: 'About 9 in 10 orders created by the bot, up from just over 8 in 10.' },
+            { label: 'Spot buy: request to order', from: 89.9, to: 67.4, fromText: '90 hrs', toText: '67 hrs', badge: '25% faster', plain: 'Orders placed almost three working days sooner.' },
+            { label: 'PO acknowledgement by suppliers', from: 31.3, to: 16.8, fromText: '31 hrs', toText: '17 hrs', badge: '46% faster', plain: 'Suppliers confirm in about 2 days instead of 4.' },
           ],
         },
         {
-          type: 'chart', kind: 'bar', span: 4, rows: 3, title: 'Bot coverage', note: 'FY26 vs FY27 H1', suffix: '%', max: 100,
-          labels: ['PR Create', 'PO Create'],
-          datasets: [{ label: 'FY26', data: [59, 84], color: '#B8C2CC' }, { label: 'FY27 H1', data: [91, 89], color: 'accent' }],
-        },
-        {
-          type: 'chart', kind: 'bar', span: 4, rows: 3, title: 'Turnaround time', note: 'Hours, lower is better', suffix: 'h',
-          labels: ['Spot buy PR to PO', 'PO acknowledgement'],
-          datasets: [{ label: 'FY26', data: [89.9, 31.3], color: '#B8C2CC' }, { label: 'FY27 H1', data: [67.4, 16.8], color: 'accent2' }],
-        },
-        {
-          type: 'cards', span: 4, rows: 3, cols: 1, list: true, title: 'What drove it · click for detail',
+          type: 'cards', span: 4, rows: 6, cols: 1, list: true, title: 'What drove it · click for detail',
           items: [
             { icon: 'Users', name: 'End-user engagement', line: 'Adoption and PR volumes up', status: 'live', statusText: 'PR bot',
               detail: { text: 'Sustained engagement with end users improved adoption and PR volumes; processes continuously reviewed to add scope and volume.' } },
@@ -109,4 +101,12 @@ const CONFIG = {
     },
   ],
 }
+export const OPS_HERO = {
+          type: 'hero', items: [
+            { value: '91%', label: 'PR Create bot (in scope)', sub: 'Up from 59% · +32 pts', tone: 'good' },
+            { value: '89%', label: 'PO Create bot', sub: 'Up from 84% · +5 pts', tone: 'good' },
+            { value: '↓25%', label: 'Spot buy TAT (PR to PO)', sub: '90 → 67 hours · orders ~3 days sooner', tone: 'good' },
+            { value: '↓46%', label: 'PO acknowledgement TAT', sub: '31 → 17 hours · 4 days to 2', tone: 'good' },
+          ],
+        }
 export default CONFIG

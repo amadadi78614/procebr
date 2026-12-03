@@ -1,5 +1,5 @@
 // Procurement EBR, laid out like the F&A and HR EBRs: Procurement first, then Transformation, Analytics and AI.
-import PROC from './data.js'
+import PROC, { OPS_HERO } from './data.js'
 
 const DANI = { name: 'Dani Viljoen', role: 'Capgemini Analytics' }
 const MO = { name: 'Mohamed Nomani', role: 'Capgemini Transformation' }
@@ -9,8 +9,8 @@ const TRANSFORMATION = {
   blocks: [
     {
       type: 'hero', items: [
-        { value: '91%', label: 'PR Create', sub: 'In scope · FY27 H1', tone: 'good' },
-        { value: '89%', label: 'PO Create', sub: 'Incl. R1 CMAC, Intercompany, mobile', tone: 'good' },
+        { value: '91%', label: 'PR Create bot', sub: 'Up from 59% at last EBR · in scope', tone: 'good' },
+        { value: '89%', label: 'PO Create bot', sub: 'Up from 84% · incl. R1 CMAC, mobile', tone: 'good' },
         { value: '>95%', label: 'PO Release', sub: 'Incl. mobile POs', tone: 'good' },
         { value: '>90%', label: 'PO Acknowledgement', sub: 'Incl. Apple POs', tone: 'good' },
       ],
@@ -173,7 +173,7 @@ const area = (key, domain, tabs) => ({ key, domain, period: 'H1 FY27', accent: '
 const OVERVIEW = area('overview', 'Overview', [{
   id: 'agenda', label: 'Overview', title: 'Procurement · H1 FY27 Executive Business Review',
   blocks: [
-    PROC.tabs.find(t => t.id === 'operations').blocks[0],
+    OPS_HERO,
     {
       type: 'agenda', span: 12, rows: 5, items: [
         { label: 'Procurement', icon: 'ShoppingCart', tab: 'procurement/agenda', line: 'Operations FY26 vs FY27 H1, way forward and service levels' },

@@ -206,6 +206,31 @@ function Shift({ b }) {
   )
 }
 
+/* ---------- Before / after improvement cards ---------- */
+function Improve({ b }) {
+  return (
+    <Card b={b}>
+      <div className="imp" style={{ gridTemplateColumns: `repeat(${b.cols || 2}, 1fr)` }}>
+        {b.items.map((x, n) => {
+          const max = Math.max(x.from, x.to)
+          return (
+            <div key={x.label} className="imp-card" style={{ animationDelay: `${n * 90}ms` }}>
+              <div className="imp-head"><span>{x.label}</span><b className="imp-badge"><Icons.TrendingUp size={13} />{x.badge}</b></div>
+              <div className="imp-nums"><em>{x.fromText}</em><Icons.ArrowRight size={18} /><strong>{x.toText}</strong></div>
+              <div className="imp-bars">
+                <div><i>FY26</i><span style={{ width: `${(x.from / max) * 100}%` }} className="old" /></div>
+                <div><i>FY27 H1</i><span style={{ width: `${(x.to / max) * 100}%` }} className="new" /></div>
+              </div>
+              <p>{x.plain}</p>
+            </div>
+          )
+        })}
+      </div>
+      {b.footnote && <p className="footnote">{b.footnote}</p>}
+    </Card>
+  )
+}
+
 /* ---------- Status tiles ---------- */
 function Tiles({ b, open }) {
   return (
@@ -547,6 +572,7 @@ export default function Block({ b, open, idx }) {
     case 'agenda': return <Agenda b={b} />
     case 'arch': return <Arch b={b} open={open} />
     case 'maturity': return <Maturity b={b} />
+    case 'improve': return <Improve b={b} />
     case 'image': return <Card b={b}><div className="img-block"><img src={b.src} alt={b.alt || b.title} /></div>{b.footnote && <p className="footnote">{b.footnote}</p>}</Card>
     default: return null
   }
