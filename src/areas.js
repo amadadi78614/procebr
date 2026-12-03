@@ -177,9 +177,9 @@ const OVERVIEW = area('overview', 'Overview', [{
     {
       type: 'agenda', span: 12, rows: 5, items: [
         { label: 'Operations', icon: 'ShoppingCart', tab: 'procurement/agenda', line: 'Operations FY26 vs FY27 H1, way forward and service levels' },
-        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/automation', line: 'RPA at scale: PR, PO, release and acknowledgement bots', who: 'Mohamed Nomani' },
-        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve', who: 'Dani Viljoen' },
-        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, our AI capability and the path to value', who: 'Mohamed and Dani' },
+        { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/automation', line: 'RPA at scale: PR, PO, release and acknowledgement bots' },
+        { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: '6 months in review and the data maturity curve' },
+        { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, our AI capability and the path to value' },
       ],
     },
   ],
