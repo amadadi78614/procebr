@@ -55,7 +55,7 @@ const CONFIG = {
         {
           type: 'waves', span: 12, rows: 3, title: 'Operational excellence initiatives',
           items: [
-            { when: 'Initiative 1', name: 'Contract operationalisation', tone: 'next', items: ['Clean up material and services lines to match the contract price book', 'Close off Opex POs at financial year-end', 'Evaluate and identify gaps'] },
+            { when: 'Initiative 1', name: 'Contract price book alignment', tone: 'next', items: ['Clean up material and services lines to match the contract price book', 'Close off Opex POs at financial year-end', 'Evaluate and identify gaps'] },
             { when: 'Initiative 2', name: 'PO management', tone: 'doing', items: ['Use dashboard analytics to unpack end-to-end operational components', 'Evaluate open POs before extension', 'Header value evaluations'] },
             { when: 'Initiative 3', name: 'e-Invoicing', tone: 'done', items: ['Onboard high-volume vendors (CMAC)', 'Roll out Phase 2: EDI', 'Report on user behaviour (TAT from invoice receipt to GRN)'] },
           ],
