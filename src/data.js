@@ -9,16 +9,6 @@ const CONFIG = {
   source: 'Procurement EBR · FY27 H1',
   tabs: [
     {
-      id: 'agenda', label: 'Agenda', title: 'Procurement · Executive Business Review',
-      blocks: [{
-        type: 'agenda', span: 12, rows: 6, items: [
-          { label: 'Operations', icon: 'BarChart3', tab: 'operations', line: 'FY26 vs FY27 H1: PR and PO bots, spot buy and acknowledgement turnaround' },
-          { label: 'Way forward', icon: 'Route', tab: 'next', line: 'Operational excellence initiatives and the operational shift' },
-          { label: 'Service levels', icon: 'ShieldCheck', tab: 'sla', line: "August '26 performance across 19 critical SLAs" },
-        ],
-      }],
-    },
-    {
       id: 'operations', label: 'Operations', title: 'FY26 vs FY27 H1: faster, more automated purchasing',
       blocks: [
         {
