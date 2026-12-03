@@ -212,13 +212,13 @@ function Improve({ b }) {
     <Card b={b}>
       <div className="imp" style={{ gridTemplateColumns: `repeat(${b.cols || 2}, 1fr)` }}>
         {b.items.map((x, n) => {
-          const max = Math.max(x.from, x.to)
+          const max = Math.max(x.from || 0, x.to)
           return (
             <div key={x.label} className="imp-card" style={{ animationDelay: `${n * 90}ms` }}>
               <div className="imp-head"><span>{x.label}</span><b className="imp-badge"><Icons.TrendingUp size={13} />{x.badge}</b></div>
-              <div className="imp-nums"><em>{x.fromText}</em><Icons.ArrowRight size={18} /><strong>{x.toText}</strong></div>
+              <div className="imp-nums">{x.fromText && <><em>{x.fromText}</em><Icons.ArrowRight size={18} /></>}<strong>{x.toText}</strong></div>
               <div className="imp-bars">
-                <div><i>FY26</i><span style={{ width: `${(x.from / max) * 100}%` }} className="old" /></div>
+                {x.from ? <div><i>FY26</i><span style={{ width: `${(x.from / max) * 100}%` }} className="old" /></div> : <div><i>FY26</i><small>{x.noBase}</small></div>}
                 <div><i>FY27 H1</i><span style={{ width: `${(x.to / max) * 100}%` }} className="new" /></div>
               </div>
               <p>{x.plain}</p>
