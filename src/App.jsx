@@ -72,7 +72,7 @@ export default function App() {
         <div className="scene-head">
           <div className="scene-k">
             <span className="kicker">{String(i + 1).padStart(2, '0')} · {tab.label}</span>
-            {tab.owner && <span className="owner"><b>{tab.owner.name}</b>{tab.owner.role}</span>}
+            {tab.owner && <span className="owner"><b>{tab.owner.role}</b></span>}
           </div>
           <h2>{tab.title}</h2>
         </div>
