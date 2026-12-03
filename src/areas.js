@@ -108,13 +108,13 @@ const AI_POC = {
   id: 'poc', label: 'Enablement', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'The capability has been demonstrated. The next challenge is enterprise enablement.',
   blocks: [
     {
-      type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence · click an outcome',
+      type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence, on Microsoft enterprise AI · click an outcome',
       sources: [
         { icon: 'Database', name: 'Enterprise data', sub: 'Data, knowledge' },
         { icon: 'Workflow', name: 'Processes', sub: 'Existing workflows' },
         { icon: 'ShieldCheck', name: 'Business rules', sub: 'Controls' },
       ],
-      core: { kicker: 'Conceptual implementation model', name: 'Enterprise AI capability', icon: 'Network', sub: 'Purpose-built · governed · integrated' },
+      core: { kicker: 'Microsoft enterprise AI', name: 'Enterprise AI capability', icon: 'BrainCircuit', sub: 'Built by Capgemini on Microsoft · governed · integrated', status: 'progress', statusText: 'With Microsoft' },
       outputs: [
         { icon: 'Sparkles', name: 'Intelligent outputs', metric: 'Context-specific', detail: { text: 'Results grounded in enterprise information and business rules, not generic answers.' } },
         { icon: 'Repeat', name: 'Workflow enablement', metric: 'Repeatable tasks', detail: { text: 'AI embedded in existing workflows to carry out specific, repeatable business tasks.' } },
