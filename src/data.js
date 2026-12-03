@@ -27,9 +27,9 @@ const CONFIG = {
           items: [
             { label: 'PR Create bot', from: 59, to: 91, fromText: '59%', toText: '91%', badge: '+32 pts', plain: 'The bot now handles 9 in 10 requests, up from about 6 in 10.' },
             { label: 'PO Create bot', from: 84, to: 89, fromText: '84%', toText: '89%', badge: '+5 pts', plain: 'About 9 in 10 orders created by the bot, up from just over 8 in 10.' },
-            { label: 'PO Release bot', to: 95, toText: '>95%', badge: '+ mobile POs', noBase: 'Not measured the same way', plain: 'Almost all releases now done by the bot, including mobile POs.' },
+            { label: 'PO Release bot', to: 95, toText: '>95%', badge: '96% same day', noBase: 'Not measured the same way', plain: '28,396 PO lines released by the bot in H1, 96% on the same day, including mobile POs.' },
             { label: 'Spot buy TAT', from: 89.9, to: 67.4, fromText: '90 hrs', toText: '67 hrs', badge: '25% faster', plain: 'Orders placed almost three working days sooner.' },
-            { label: 'PO acknowledgement TAT', from: 31.3, to: 16.8, fromText: '31 hrs', toText: '17 hrs', badge: '46% faster', plain: 'Suppliers confirm in about 2 days instead of 4.' },
+            { label: 'PO acknowledgement TAT', from: 31.3, to: 16.8, fromText: '31 hrs', toText: '17 hrs', badge: '46% faster', plain: 'Suppliers confirm in about 2 days instead of 4; the bot handles 99.6% of acknowledgements.' },
           ],
         },
         {
