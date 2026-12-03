@@ -110,9 +110,9 @@ const AI_POC = {
     {
       type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence · click an outcome',
       sources: [
-        { icon: 'Database', name: 'Enterprise information', sub: 'Data and knowledge' },
-        { icon: 'Workflow', name: 'Business processes', sub: 'Existing workflows' },
-        { icon: 'ShieldCheck', name: 'Business rules', sub: 'Context and controls' },
+        { icon: 'Database', name: 'Enterprise data', sub: 'Data, knowledge' },
+        { icon: 'Workflow', name: 'Processes', sub: 'Existing workflows' },
+        { icon: 'ShieldCheck', name: 'Business rules', sub: 'Controls' },
       ],
       core: { kicker: 'Conceptual implementation model', name: 'Enterprise AI capability', icon: 'Network', sub: 'Purpose-built · governed · integrated' },
       outputs: [
@@ -128,8 +128,10 @@ const AI_POC = {
           detail: { text: 'Practical AI development has shown the potential to apply enterprise information and business logic to specific, repeatable business tasks, moving beyond conventional personal AI productivity.' } },
         { icon: 'Lightbulb', name: 'What we have learned', line: 'Adoption is paced by people, data and governance', status: 'complete', statusText: 'Learned',
           detail: { text: 'AI capability is advancing rapidly, but meaningful enterprise adoption is paced by stakeholder involvement, information dependencies, governance and workflow integration.' } },
-        { icon: 'KeyRound', name: 'The hurdle we are clearing', line: 'Licences, approved environments, infrastructure', status: 'progress', statusText: 'In progress',
+        { icon: 'KeyRound', name: 'The hurdle we are clearing', line: 'Licences, approved environments, infrastructure', status: 'confirm', statusText: 'Hurdle',
           detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move demonstrated capabilities towards operational deployment.', rows: [['Under way', 'Licence motivations · working directly with Microsoft · other routes to the right architecture']] } },
+        { icon: 'Building2', name: 'Working directly with Microsoft', line: 'Enterprise AI access and an approved environment', status: 'progress', statusText: 'In progress',
+          detail: { text: 'One of several angles we are pursuing to put the right architecture in place for the practical AI projects across Shared Services, alongside licence motivations.', rows: [['With Microsoft', 'Enterprise AI tools and licences · an approved environment to prove capability safely'], ['Other routes', 'Hybrid or enterprise-contained where a use case needs it']] } },
       ],
     },
     {
