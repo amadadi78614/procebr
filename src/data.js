@@ -59,37 +59,6 @@ const CONFIG = {
         },
       ],
     },
-    {
-      id: 'sla', label: 'Service levels', title: "Service levels: August '26 performance",
-      blocks: [
-        {
-          type: 'hero', items: [
-            { value: '19', label: 'Critical SLAs', sub: 'Purchasing, supplier, master data, P-Card, sourcing, governance' },
-            { value: '17 of 18', label: 'Measured SLAs at 100% (Capgemini)', sub: 'Open order management the exception', tone: 'good' },
-            { value: '4,818', label: 'PRs converted to POs', sub: '100% Capgemini · 97% overall' },
-            { value: '1,499', label: 'PO acknowledgements', sub: '100% within SLA', tone: 'good' },
-          ],
-        },
-        {
-          type: 'tiles', span: 12, rows: 1, cols: 4, title: 'Where Telkom overall performance is below standard · click for detail',
-          items: [
-            { label: 'Open order management (std 95%)', value: '0%', tone: 'red', detail: { text: '2,294 open orders against 12 actioned; Capgemini 1%. Linked to the PO management initiative.' } },
-            { label: '(Prospective) supplier onboarding, single (std 95%)', value: '66%', tone: 'red', detail: { text: '9 of 9 within Capgemini SLA; overall 66%.' } },
-            { label: 'Spot buy: PR to quote finalisation (std 98%)', value: '85%', tone: 'amber', detail: { text: '328 of 329 within Capgemini SLA; overall 85%.' } },
-            { label: '(Transactional) supplier onboarding, single (std 95%)', value: '90%', tone: 'amber', detail: { text: '30 of 30 within Capgemini SLA; overall 90%.' } },
-          ],
-        },
-        {
-          type: 'tiles', span: 12, rows: 1, cols: 4, title: 'Selected SLAs at 100% (Capgemini) · volumes in August',
-          items: [
-            { label: 'PR to PO conversion', value: '4,818', tone: 'green' },
-            { label: 'PO acknowledgements', value: '1,499', tone: 'green' },
-            { label: 'PO amendments', value: '920', tone: 'green' },
-            { label: 'Contracts', value: '258', tone: 'green' },
-          ],
-        },
-      ],
-    },
   ],
 }
 export const OPS_HERO = {
