@@ -206,6 +206,32 @@ function Shift({ b }) {
   )
 }
 
+/* ---------- Automated vs manual split ---------- */
+function Split({ b }) {
+  const fmt = n => n.toLocaleString('en-ZA')
+  return (
+    <Card b={b}>
+      <div className="split">
+        <div className="split-legend">{b.keys.map(k => <span key={k.id}><i style={{ background: k.color }} />{k.label}</span>)}</div>
+        {b.rows.map((r, n) => {
+          const tot = b.keys.reduce((a, k) => a + (r[k.id] || 0), 0)
+          const auto = b.keys.filter(k => k.auto).reduce((a, k) => a + (r[k.id] || 0), 0)
+          return (
+            <div key={r.label} className={'split-row' + (r.total ? ' total' : '')} style={{ animationDelay: `${n * 80}ms` }}>
+              <div className="split-name"><b>{r.label}</b><small>{fmt(tot)}</small></div>
+              <div className="split-bar">
+                {b.keys.map(k => r[k.id] ? <span key={k.id} style={{ width: `${(r[k.id] / tot) * 100}%`, background: k.color }} title={`${k.label}: ${fmt(r[k.id])}`}>{r[k.id] / tot > 0.07 ? `${Math.round((r[k.id] / tot) * 100)}%` : ''}</span> : null)}
+              </div>
+              <div className="split-pct"><b>{Math.round((auto / tot) * 100)}%</b><small>auto</small></div>
+            </div>
+          )
+        })}
+      </div>
+      {b.footnote && <p className="footnote">{b.footnote}</p>}
+    </Card>
+  )
+}
+
 /* ---------- Before / after improvement cards ---------- */
 function Improve({ b }) {
   return (
@@ -572,6 +598,7 @@ export default function Block({ b, open, idx }) {
     case 'agenda': return <Agenda b={b} />
     case 'arch': return <Arch b={b} open={open} />
     case 'maturity': return <Maturity b={b} />
+    case 'split': return <Split b={b} />
     case 'improve': return <Improve b={b} />
     case 'image': return <Card b={b}><div className="img-block"><img src={b.src} alt={b.alt || b.title} /></div>{b.footnote && <p className="footnote">{b.footnote}</p>}</Card>
     default: return null

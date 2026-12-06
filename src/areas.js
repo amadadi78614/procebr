@@ -36,6 +36,37 @@ const TRANSFORMATION = {
   ],
 }
 
+const SPLIT = {
+  id: 'split', label: 'Automated vs manual', owner: MO, title: 'How much is automated, and how much is still manual',
+  blocks: [
+    {
+      type: 'hero', items: [
+        { value: '9 in 10', label: 'Automated in the bot\'s scope', sub: 'About 1 in 10 still manual', tone: 'good' },
+        { value: '7 in 10', label: 'Automated across all transactions', sub: '133,891 of 192,675 · Apr–Oct 2026', tone: 'good' },
+        { value: '3 in 10', label: 'Still manual overall', sub: '58,784 transactions', tone: 'warn' },
+        { value: '73%', label: 'Of manual work is PR creation', sub: 'Mostly non-CMAC PRs · next bot scope' },
+      ],
+    },
+    {
+      type: 'split', span: 12, rows: 4, title: 'Bot, SAP and manual by process · April to October 2026',
+      footnote: 'PO Release and acknowledgement: April to September. PR Create includes non-CMAC PRs, which are outside the bot\'s current scope.',
+      keys: [
+        { id: 'bot', label: 'Bot', color: '#0070AD', auto: true },
+        { id: 'sap', label: 'SAP auto, Ariba, SRM', color: '#009FE3', auto: true },
+        { id: 'man', label: 'Manual', color: '#C9D1DA' },
+      ],
+      rows: [
+        { label: 'PR Create', bot: 44109, man: 43140 },
+        { label: 'PO Create', bot: 12644, sap: 20275, man: 4321 },
+        { label: 'PO Amend', bot: 21140, man: 9444 },
+        { label: 'PO Release', bot: 9767, sap: 600, man: 1781 },
+        { label: 'PO Acknowledgement', bot: 25356, man: 98 },
+        { label: 'All transactions', bot: 113016, sap: 20875, man: 58784, total: true },
+      ],
+    },
+  ],
+}
+
 const ANALYTICS = {
   id: 'analytics', label: '6 months in review', owner: DANI, title: '6 months in review: a trusted procurement data foundation',
   blocks: [
@@ -188,7 +219,7 @@ const OVERVIEW = area('overview', 'Overview', [{
 export const DOMAINS = [
   OVERVIEW,
   PROC,
-  area('transformation', 'Transformation', [TRANSFORMATION]),
+  area('transformation', 'Transformation', [TRANSFORMATION, SPLIT]),
   area('analytics', 'Analytics', [ANALYTICS, MATURITY]),
   area('ai', 'AI', [AI_LEARNED, AI_POC, AI_PATH]),
 ]
