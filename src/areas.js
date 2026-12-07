@@ -136,7 +136,7 @@ const AI_LEARNED = {
 }
 
 const AI_POC = {
-  id: 'poc', label: 'AI capability', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'Our AI capability, and what it takes to enable it across Shared Services',
+  id: 'capability', label: 'AI capability', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'Our AI capability, and what it takes to enable it across Shared Services',
   blocks: [
     {
       type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence, on Microsoft enterprise AI · click an outcome',
