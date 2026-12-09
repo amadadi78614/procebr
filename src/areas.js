@@ -8,15 +8,7 @@ const TRANSFORMATION = {
   id: 'automation', label: 'Automation', owner: MO, title: 'RPA at scale: the bots now carry purchasing',
   blocks: [
     {
-      type: 'hero', items: [
-        { value: '91%', label: 'PR Create bot', sub: 'Up from 59% at last EBR · in scope', tone: 'good' },
-        { value: '89%', label: 'PO Create bot', sub: 'Up from 84% · incl. R1 CMAC, mobile', tone: 'good' },
-        { value: '>95%', label: 'PO Release', sub: 'Incl. mobile POs', tone: 'good' },
-        { value: '>90%', label: 'PO Acknowledgement', sub: 'Incl. Apple POs', tone: 'good' },
-      ],
-    },
-    {
-      type: 'cards', span: 6, rows: 3, cols: 1, list: true, title: 'Delivered',
+      type: 'cards', span: 6, rows: 5, cols: 1, list: true, title: 'Delivered',
       items: [
         { icon: 'ListPlus', name: 'R1 services in PRs', line: 'More PR lines handled by the bot', status: 'live', statusText: 'Delivered' },
         { icon: 'Apple', name: 'Apple acknowledgement', line: 'Apple POs acknowledged automatically', status: 'live', statusText: 'Delivered' },
@@ -25,7 +17,7 @@ const TRANSFORMATION = {
       ],
     },
     {
-      type: 'cards', span: 6, rows: 3, cols: 1, list: true, title: 'In flight and next',
+      type: 'cards', span: 6, rows: 5, cols: 1, list: true, title: 'In flight and next',
       items: [
         { icon: 'FileX', name: 'Deletion letter review', line: 'Automated review of deletion letters', status: 'progress', statusText: 'In flight' },
         { icon: 'CreditCard', name: 'Virtual Pay solution (ABSA VCN)', line: 'Purchasing card virtual pay', status: 'progress', statusText: 'In flight' },
@@ -58,7 +50,7 @@ const SPLIT = {
       rows: [
         { label: 'PR Create', bot: 44109, man: 43140 },
         { label: 'PO Create', bot: 12644, sap: 20275, man: 4321 },
-        { label: 'PO Amend', bot: 21140, man: 9444 },
+        { label: 'PO Amend', bot: 21140, man: 9444, colors: { bot: '#7CC4EA' } },
         { label: 'PO Release', bot: 9767, sap: 600, man: 1781 },
         { label: 'PO Acknowledgement', bot: 25356, man: 98 },
         { label: 'All transactions', bot: 113016, sap: 20875, man: 58784, total: true },

@@ -220,7 +220,7 @@ function Split({ b }) {
             <div key={r.label} className={'split-row' + (r.total ? ' total' : '')} style={{ animationDelay: `${n * 80}ms` }}>
               <div className="split-name"><b>{r.label}</b><small>{fmt(tot)}</small></div>
               <div className="split-bar">
-                {b.keys.map(k => r[k.id] ? <span key={k.id} style={{ width: `${(r[k.id] / tot) * 100}%`, background: k.color }} title={`${k.label}: ${fmt(r[k.id])}`}>{r[k.id] / tot > 0.07 ? `${Math.round((r[k.id] / tot) * 100)}%` : ''}</span> : null)}
+                {b.keys.map(k => r[k.id] ? <span key={k.id} style={{ width: `${(r[k.id] / tot) * 100}%`, background: (r.colors && r.colors[k.id]) || k.color }} title={`${k.label}: ${fmt(r[k.id])}`}>{r[k.id] / tot > 0.07 ? `${Math.round((r[k.id] / tot) * 100)}%` : ''}</span> : null)}
               </div>
               <div className="split-pct"><b>{Math.round((auto / tot) * 100)}%</b><small>auto</small></div>
             </div>
