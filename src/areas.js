@@ -211,7 +211,7 @@ const OVERVIEW = area('overview', 'Overview', [{
 export const DOMAINS = [
   OVERVIEW,
   PROC,
-  area('transformation', 'Transformation', [TRANSFORMATION, SPLIT]),
+  area('transformation', 'Transformation', [TRANSFORMATION]),
   area('analytics', 'Analytics', [ANALYTICS, MATURITY]),
   area('ai', 'AI', [AI_LEARNED, AI_POC, AI_PATH]),
 ]
